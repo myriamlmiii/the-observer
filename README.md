@@ -2,7 +2,7 @@
 
 > Science begins when reality becomes compressible.
 >
-> https://the-observer.pages.dev
+> [Open the simulation](https://the-observer.pages.dev/observe) · [Read the method](https://the-observer.pages.dev/method) · [Explore the physics](lib/physics.js)
 
 A cinematic computational science project where a synthetic observer attempts to rediscover the laws of reality through entropy analysis, causal inference, prediction dynamics, and symbolic structure inside simulated universes.
 
@@ -194,7 +194,7 @@ lib/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/the-observer.git
+git clone https://github.com/myriamlmiii/the-observer.git
 ```
 
 Go into the project:
