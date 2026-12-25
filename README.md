@@ -189,37 +189,22 @@ lib/
 
 ---
 
-## Installation
-
-Clone the repository:
+## Run locally
 
 ```bash
 git clone https://github.com/myriamlmiii/the-observer.git
-```
-
-Go into the project:
-
-```bash
 cd the-observer
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Run development server:
-
-```bash
+npm ci
 npm run dev
 ```
 
-Open:
+Open [the simulation](http://localhost:3000/observe) or [the method notes](http://localhost:3000/method).
 
-```bash
-http://localhost:3000
-```
+## Contributing
+
+Read the [project guidance](./AGENTS.md) before changing the Next.js app. The simulation starts with [initial conditions](./lib/universes.js), updates particle positions in [the physics step](./lib/physics.js), and calculates metrics in [the analysis module](./lib/analysis.js).
+
+Before submitting a change, run `npm run lint` and `npm run build`. For changes to the simulation, compare the same initial conditions before and after the change.
 
 ---
 
