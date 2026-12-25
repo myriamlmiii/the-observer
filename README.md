@@ -1,5 +1,9 @@
 # THE OBSERVER
 
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#observer)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+When does a particle swarm become harder to predict? Replay deterministic initial conditions using the project’s physics step. The entropy score describes the spread of final speeds across 24 bins. It is normalized by the maximum possible bin entropy.
+
 > Science begins when reality becomes compressible.
 >
 > [Open the simulation](https://the-observer.pages.dev/observe) · [Read the method](https://the-observer.pages.dev/method) · [Explore the physics](lib/physics.js)
@@ -7,6 +11,10 @@
 A cinematic computational science project where a synthetic observer attempts to rediscover the laws of reality through entropy analysis, causal inference, prediction dynamics, and symbolic structure inside simulated universes.
 
 ---
+
+## Check the physics
+
+Run `node --test test/simulation.test.mjs` with Node.js 22.12 or newer. The [six tests](test/simulation.test.mjs) cover entropy bounds, replay, attraction, immutability, wall reflection and coincident bodies. They use the simulation modules directly.
 
 ## Overview
 
